@@ -23,7 +23,7 @@ Outcome of an activity should be one or more work products
 * Project manager and Software architect will setup a meeting with stakeholders and discuss the outcome of Design of the product document.
 * They will agree at start requirements and start changes in the requirements and accept the terms on both sides.
   * Project manager (R), Software Architect (C), CEO (A)
-  * Work product: [Requirements_tracking.xlsx](https://github.com/smidlma/swi-sdlc/files/10142724/Requirements_tracking.xlsx)
+  * Work product: [Requirements Specification](https://github.com/smidlma/swi-sdlc/files/10142724/Requirements_tracking.xlsx)
 
 ![image](https://user-images.githubusercontent.com/58640322/205339734-1b939a0d-bc4a-4335-a0af-810ce5b0659b.png)
 
