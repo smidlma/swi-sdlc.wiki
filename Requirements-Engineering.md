@@ -12,10 +12,12 @@ Outcome of an activity should be one or more work products
 * Project Manager will go through known issues and new problems.
 * Will setup a meeting with stakeholders and go through known requirements.
   * Project Manager (R), CEO (A)
+  * Work product: [Vision.docx](https://github.com/smidlma/swi-sdlc/files/10142532/Vision.docx)
 
 ### Design the product -> Use case diagrams
 * Based on High level analysis and stakeholders needs, Design of the product will be created. It will consist use case diagrams for requirements. Project manager will be consultant for Software architect.
   * Project Manager (C, A), Software Architect (R)
+  * Work products describe here: 
 
 ### Present outcome to stakeholders -> Agreement on basics requirements and start changes
 * Project manager and Software architect will setup a meeting with stakeholders and discuss the outcome of Design of the product document.
