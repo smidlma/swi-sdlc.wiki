@@ -40,7 +40,7 @@ Outcome of an activity should be one or more work products
 The Object Constraint Language (OCL) is a [declarative language](https://en.wikipedia.org/wiki/Declarative_language) describing rules applying to [Unified Modeling Language](https://en.wikipedia.org/wiki/Unified_Modeling_Language) (UML)
 
 
-<img width="620" src="https://user-images.githubusercontent.com/58640322/205346919-9e51cd98-fbe5-47b8-aba5-2b2c751d2185.png"/>
+<img width="720" src="https://user-images.githubusercontent.com/58640322/205346919-9e51cd98-fbe5-47b8-aba5-2b2c751d2185.png"/>
 
 ```python
 context: User
@@ -53,5 +53,5 @@ context Pipeline::runPipeline() post: self.runnedRounds=self.runnedRounds@pre+1
 
 ```python
 context PipelineManager
-def getAllRunningPipelines : List<Pipeline> = self.pipelines.get(p|p.isRunning()).collect(transferedData)
+def getAllRunningPipelinesTransferedInfo : List<Pipeline> = self.pipelines.get(p|p.isRunning()).collect(transferedData)
 ```
