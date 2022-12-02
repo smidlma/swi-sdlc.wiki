@@ -34,3 +34,24 @@ Outcome of an activity should be one or more work products
   * Work product: Jira Backlog
 
 ![image](https://user-images.githubusercontent.com/58640322/205340171-5f1b36ef-cbce-45eb-9558-b8202af97ff6.png)
+
+
+## Constrains for the tasks example
+The Object Constraint Language (OCL) is a [declarative language](https://en.wikipedia.org/wiki/Declarative_language) describing rules applying to [Unified Modeling Language](https://en.wikipedia.org/wiki/Unified_Modeling_Language) (UML)
+
+
+<img width="620" src="https://user-images.githubusercontent.com/58640322/205346919-9e51cd98-fbe5-47b8-aba5-2b2c751d2185.png"/>
+
+```python
+context: User
+inv: User::AllInstances()->isUnique(email)
+```
+
+```python
+context Pipeline::runPipeline() post: self.runnedRounds=self.runnedRounds@pre+1
+```
+
+```python
+context PipelineManager
+def getAllRunningPipelines : List<Pipeline> = self.pipelines.get(p|p.isRunning()).collect(transferedData)
+```
