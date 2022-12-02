@@ -6,6 +6,8 @@ Brief description how we handle Requirements Engineering process in our company.
 
 The core actions is described as Activities
 
+Outcome of an activity should be one or more work products
+
 ### Analyze new problem -> High level project analysis
 * Project Manager will go through known issues and new problems.
 * Will setup a meeting with stakeholders and go through known requirements.
