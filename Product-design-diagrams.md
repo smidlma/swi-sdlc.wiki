@@ -6,6 +6,7 @@
 Use case diagram is the primary form of system/software requirements for a new software program underdeveloped. Use cases specify the expected behavior (what), and not the exact method of making it happen (how). Use cases once specified can be denoted both textual and visual representation (i.e. use case diagram). A key concept of use case modeling is that it helps us design a system from the end user's perspective. It is an effective technique for communicating system behavior in the user's terms by specifying all externally visible system behavior. 
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/58640322/205332125-981b8183-cc10-4cc0-882f-5a41882617a8.png">
+
 ## Use Case specification by Sequence diagram
 
 ![image](https://user-images.githubusercontent.com/58640322/205918341-35048515-9cc2-4a8b-b50c-e8cb155f521b.png)
